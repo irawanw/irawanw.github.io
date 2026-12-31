@@ -112,3 +112,4 @@ import{Gt as e,Hr as t,It as n,J as r,L as i,T as a,Vr as o,l as s,nr as c,pt as
         gl_Position = projectionMatrix * mvPosition;
         `),e.fragmentShader=`uniform bool uCustomNormals;
 `+e.fragmentShader.replace(`#include <normal_fragment_begin>`,p.normal_fragment_begin.replace(`normal *= faceDirection;`,`if (!uCustomNormals) { normal *= faceDirection; }`)),Object.defineProperty(n.userData,"shader",{value:e,configurable:!0,enumerable:!1})},n},_(B,`defaultLODLevels`,[{distance:0,detail:{}},{distance:100,hysteresis:.05,detail:{sectionStride:3,segmentFactor:.75,leafStride:2,leafScale:1.25}},{distance:250,hysteresis:.05,detail:{sectionStride:6,segmentFactor:.4,leafStride:2,leafScale:1.3,billboard:C.Single}}]);var V=B;export{V as Tree};
+//# sourceMappingURL=ez-tree.es-B4caevgL.js.map

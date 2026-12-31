@@ -1,1 +1,0 @@
-export{o as installFarShade}from"./farShadeBake-C2rClU7-.js";

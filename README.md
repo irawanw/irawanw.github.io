@@ -1,6 +1,6 @@
 # STRAND
 
-A walking world in the browser: Scottish coast, oak woods, hills, sea and sky.
+A walking world in the browser: Scottish coast, native woods, hills, sea and sky.
 
 **Play: https://irawanw.github.io/strand/**
 

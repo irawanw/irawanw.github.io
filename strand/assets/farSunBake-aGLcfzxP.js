@@ -1,1 +1,0 @@
-export{n as installFarSunBake}from"./farSunBake-YnIDFtYl.js";

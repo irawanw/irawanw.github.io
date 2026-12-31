@@ -1,0 +1,1 @@
+export{n as installFarSunBake}from"./farSunBake-Dl7yCRxK.js";

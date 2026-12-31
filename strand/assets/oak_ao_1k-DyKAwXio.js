@@ -1,1 +1,2 @@
 var e=`/strand/assets/oak_color_1k-Y6fizdck.jpg`,t=`/strand/assets/oak_normal_1k-C8kyIEQv.jpg`,n=`/strand/assets/oak_roughness_1k-CDkyKLZe.jpg`,r=`/strand/assets/oak_ao_1k-DUJgKwMD.jpg`;export{e as i,n,t as r,r as t};
+//# sourceMappingURL=oak_ao_1k-DyKAwXio.js.map

@@ -1,0 +1,1 @@
+export{o as installFarShade}from"./farShadeBake-1sVxSs_h.js";

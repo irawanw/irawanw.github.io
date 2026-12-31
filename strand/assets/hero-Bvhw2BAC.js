@@ -1,1 +1,2 @@
 var e={tree:{x:-1828,z:-4014,scale:1,yaw:.7},bushes:[{x:-1834,z:-4011,scale:1.1,yaw:2.2},{x:-1822,z:-4018,scale:.85,yaw:4.1},{x:-1830,z:-4020,scale:1.25,yaw:.4},{x:-1838,z:-4016,scale:.95,yaw:5.4}],treeShape:{lengthScale:.21,radiusScale:.34},bushShape:{lengthScale:.045,radiusScale:.07},bark:{tile:1.6,normalGain:1.15,gainEz:.7,normalGainEz:1.4},leaf:{hueJitter:.04,thickness:.7,thicknessEz:0,gainEz:.55,satEz:1.15,crownAoEz:[.22,.36],tint:[.85,1,.35]}};export{e as t};
+//# sourceMappingURL=hero-Bvhw2BAC.js.map
