@@ -7,6 +7,10 @@ A walking world in the browser: Scottish coast, oak woods, hills, sea and sky.
 Needs a desktop browser with WebGPU (current Chrome or Edge) and a real graphics card.
 The download is about 130 MB and the first load can take a minute.
 
+## Source code
+
+https://github.com/irawanw/strand-world
+
 ## Licences
 
 STRAND's own code is under the [MIT licence](strand/LICENSE.txt). It builds on other open projects:
