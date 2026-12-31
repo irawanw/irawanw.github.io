@@ -1,0 +1,1 @@
+export{n as installFarSunBake}from"./farSunBake-hb0DeScG.js";
