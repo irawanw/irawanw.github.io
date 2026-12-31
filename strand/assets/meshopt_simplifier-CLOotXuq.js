@@ -1,0 +1,1 @@
+export{t as MeshoptSimplifier}from"./meshopt_simplifier-PNivYh_Y.js";

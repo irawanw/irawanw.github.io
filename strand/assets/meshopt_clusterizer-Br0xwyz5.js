@@ -1,0 +1,1 @@
+export{t as MeshoptClusterizer}from"./meshopt_clusterizer-CdkjTwvt.js";

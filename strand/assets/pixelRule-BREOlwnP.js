@@ -1,0 +1,1 @@
+var e={lobeM:.01,leafM:.1,clusterM:.4,clumpM:2,fadeS:2,hysteresis:.1};function t(e,t){return 2*Math.tan(e*Math.PI/360)/Math.max(1,t)}function n(e,n,r){let i=t(n,r);return{startM:e/(1.5*i),endM:e/i}}function r(e,t,r){return[n(e.lobeM,t,r),n(e.leafM,t,r),n(e.clusterM,t,r)]}function i(e,t){return{loM:e.startM*(1-t),hiM:e.endM*(1+t)}}export{t as i,i as n,r,e as t};

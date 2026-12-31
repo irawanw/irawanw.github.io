@@ -1,0 +1,1 @@
+export{t as bakeOakLeafTexture,n as oakLeafTexPixels}from"./oakLeafTexture-DUVVipiz.js";
