@@ -1,0 +1,2 @@
+function e(){let e=typeof window>`u`?void 0:window;return e?.__STRAND_QUERY??e?.location?.search??(typeof location>`u`?``:location.search)}export{e as t};
+//# sourceMappingURL=pageSearch-CjioHqtT.js.map

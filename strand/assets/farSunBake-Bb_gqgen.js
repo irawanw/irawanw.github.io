@@ -1,0 +1,1 @@
+export{r as installFarSunBake}from"./farSunBake-R-MSFib7.js";

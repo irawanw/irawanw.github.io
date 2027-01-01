@@ -1,0 +1,2 @@
+function e(e,t,n){let r=Math.imul(e|0,2654435761)^Math.imul(t|0,2246822507)^Math.imul(n|0,3266489909);return r^=r>>>16,r=Math.imul(r,2146121005),r^=r>>>15,(r>>>0)/4294967296}function t(t,n,r){let i=Math.floor(t),a=Math.floor(n),o=t-i,s=n-a,c=o*o*(3-2*o),l=s*s*(3-2*s),u=e(i,a,r),d=e(i+1,a,r),f=e(i,a+1,r),p=e(i+1,a+1,r);return(u*(1-c)+d*c)*(1-l)+(f*(1-c)+p*c)*l}function n(e,n,r){let i=0,a=.5,o=1;for(let s=0;s<3;s++)i+=a*t(e*o,n*o,r+s*17),o*=2,a*=.5;return i/.875}export{e as n,n as t};
+//# sourceMappingURL=hashNoise-DgKeCDuv.js.map
