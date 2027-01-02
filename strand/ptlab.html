@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STRAND ProcThreeTree lab</title>
+<style>html,body{background:#8db8e4;height:100%;margin:0;overflow:hidden}canvas{display:block}#info{color:#fff;text-shadow:0 1px 2px #000;font:13px/1.4 system-ui,sans-serif;position:fixed;top:8px;left:10px}</style>
+  <script type="module" crossorigin src="/strand/assets/ptlab-COi6MvU2.js"></script>
+  <link rel="modulepreload" crossorigin href="/strand/assets/three.core-CidjuJP3.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/sceneUniform-GJpdmNwd.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/canvasCapture-C0L3s8fw.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/pageSearch-CjioHqtT.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/realism-C5QEfs-1.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/materials-DMiwC8WC.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/rng-Edc04m8Q.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/water-CUub56jP.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/scatter-DN9q4nJS.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/uniforms-Dj5lOuJ7.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/placeScenes-C43QyT3L.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/light-it_65Tow.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/bakeSession-BXPVLDM9.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/tree3d-CAe9rjFV.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/preload-helper-hrUdmeuN.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/hero-Bvhw2BAC.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/oak_ao_1k-DyKAwXio.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/heroAssets-oqneKWsG.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/fields-BW77MUgE.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/demMap-BRCY4RhA.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/createField-BQRsAsJo.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/glslIncludes-CzFPNOar.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/macroTexture-CYKKERLP.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/shadowCasters-D5e6LFny.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/oakLab-OlyVDwLG.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/instLayout-CTeFwh9T.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/heroSystem-CyCHijnN.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/forestWalkLab-C-QwCJ22.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/record-CIADDRZ3.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/groundNoiseWgsl-L8BRdeqK.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/nodeMaterialTsl-BUJeo9Qx.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/pixelRule-BREOlwnP.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/decider-CQYmiMu3.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/standXform-BURLivR4.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/oakLeaf-B_g5Ebwc.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/mergedLeaves-DF486_Re.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/treeBarkUniforms-BGO6gPK_.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/phenology-CW6QuREk.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/profile-CPOvZU0S.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/ptBuild-CbsuOG-J.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/hashNoise-DgKeCDuv.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/farShadeMap-B2vHSvnx.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/crownTintTsl-BIZ0iLMW.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/ptMaterials-CI9DPYql.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/leaves-BrnbCSLl.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/scTubes-BwVbK362.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/zoom-D3EW5XkB.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/oakBark-Gsm2HpTq.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/placement-SXQ4Qxsq.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/sotmLeaves-BRJgccBZ.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/scLines-C1nY5AA1.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/oakLeafTexture-DUVVipiz.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/OrbitControls-CXKSvzuN.js">
+  <link rel="modulepreload" crossorigin href="/strand/assets/labPage-B679zj3H.js">
+</head>
+<body><div id="info">growing the ProcThreeTree oak in a worker...</div><script>(function(){try{var u=new URL(location.href);if(!u.searchParams.has('gpu'))u.searchParams.set('gpu','webgpu');if(!u.searchParams.has('lab'))u.searchParams.set('lab','fw');if(!u.searchParams.has('oak'))u.searchParams.set('oak','sotm');if(!u.searchParams.has('field'))u.searchParams.set('field','1');if(!u.searchParams.has('pose')&&!u.searchParams.has('cam'))u.searchParams.set('pose','coast_forest');history.replaceState(history.state,'',u.pathname+u.search+u.hash);}catch(e){}})();</script></body>
+</html>

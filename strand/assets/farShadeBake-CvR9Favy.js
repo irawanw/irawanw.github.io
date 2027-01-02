@@ -1,0 +1,1 @@
+export{o as installFarShade}from"./farShadeBake-Bi3jcLfP.js";

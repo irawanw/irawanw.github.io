@@ -1,0 +1,2 @@
+var e={baseFovDeg:70,key:`KeyQ`,fovDeg:15,timeS:.25},t={k:1},n=2e-4;function r(r,i,a){let o=i?e.fovDeg/70:t.k,s=1-Math.exp(-Math.max(0,a)/e.timeS),c=r+(o-r)*s;return Math.abs(o-c)<n?o:c}export{e as n,r,t};
+//# sourceMappingURL=zoom-D3EW5XkB.js.map
